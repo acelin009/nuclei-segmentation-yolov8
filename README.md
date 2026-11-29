@@ -27,7 +27,9 @@ Read these numbers with three caveats:
 - The baseline is a single fixed configuration that assumes bright nuclei on a dark background. It is a reference point, not a tuned classical pipeline.
 - The split is by image, not by experiment (see [Limitations](#limitations)).
 
-TODO (figure): add a side-by-side example of annotation, baseline and YOLOv8n prediction on one test image, exported from the notebook.
+![Original image, nucleus annotations, and YOLOv8n predictions](prediction_example.png)
+
+*Example validation image showing the original image, annotated nuclei, and YOLOv8n predictions.*
 
 ## Why this is hard
 
@@ -130,7 +132,9 @@ The differences are modest and come from one training run per model. The thresho
 - **Count error can hide instance errors.** `f29fd9c52e04` has a count error of only 11, yet 147 predictions and 136 annotations are unmatched. A low count error does not mean the nuclei were found one by one.
 - **`4e07a653352b` is the worst count error and a hard example, not typical performance.** 45 instances matched. The coverage heuristic (a prediction covering at least 25% of two or more annotations) flagged 30 predictions as possible merges. These are possible merges, not confirmed ones, and the notebook does not establish why the other annotations went unmatched. Unmatched does not necessarily mean missed or spurious: poor boundary overlap also prevents a match.
 
-TODO (figure): add the color-coded error overlay for `4e07a653352b` (matched, unmatched and possibly merged instances), exported from the `inspect_yolo_errors` cell.
+![YOLOv8n error analysis showing matched, unmatched, and possible merged nuclei](error_analysis.png)
+
+*Error analysis on a difficult test image. Possible merges are flagged by a coverage heuristic and require visual confirmation.*
 
 ## Reproducing the project
 
