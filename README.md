@@ -227,3 +227,8 @@ print("Predicted nuclei:", 0 if result.masks is None else len(result.masks))
 - Kaggle competition: [2018 Data Science Bowl](https://www.kaggle.com/c/data-science-bowl-2018)
 - Dataset paper: Caicedo et al., "Nucleus segmentation across imaging experiments: the 2018 Data Science Bowl," *Nature Methods* 16, 1247–1253 (2019). [Open-access version](https://pmc.ncbi.nlm.nih.gov/articles/PMC6919559/), DOI 10.1038/s41592-019-0612-7
 - Ultralytics: [documentation](https://docs.ultralytics.com/)
+
+## License
+
+The code in this repository is licensed under the GNU AGPL-3.0 License.
+The dataset is subject to its own terms.
