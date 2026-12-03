@@ -47,13 +47,17 @@ Counting depends on the quality of instance separation. Missed nuclei, duplicate
 
 ## Prediction gallery
 
-Explore the [project notebooks and their saved outputs](https://github.com/acelin009/nuclei-segmentation-yolov8) for the original experimental visualizations.
+The following visualization showcases the actual experimental output from the nuclei segmentation and counting pipeline.
 
-<!-- Add actual saved prediction images here once their repository paths are confirmed. Example:
-| Original microscopy image | YOLOv8 prediction |
-|---|---|
-| ![Original](docs/assets/original.png) | ![Prediction](docs/assets/prediction.png) |
--->
+<p align="center">
+  <img src="./prediction_example.png" alt="Nuclei segmentation and prediction mapping" width="100%">
+</p>
+
+<p align="center">
+  <em>Figure 1. Experimental nuclei segmentation and prediction visualization.</em>
+</p>
+
+Explore the [project notebooks](https://github.com/acelin009/nuclei-segmentation-yolov8) for the complete implementation and experimental outputs.
 
 ## Evaluation
 
